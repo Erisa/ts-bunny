@@ -1,5 +1,5 @@
 variable "TS_VERSION" {
-    default = "v1.104.1"
+    default = "v1.104.2"
 }
 
 variable "LATEST" {
